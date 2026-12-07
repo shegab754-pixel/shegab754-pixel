@@ -97,9 +97,12 @@ A UI/UX design project focused on creating a user-friendly experience for pet ca
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shegab754-pixel&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shegab754-pixel&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages"/>
+  <a href="https://gitshine.com/stats/shegab754-pixel">
+    <img src="https://gitshine.com/card/shegab754-pixel" width="90%" alt="GitHub Statistics"/>
+  </a>
 </p>
+
+<h2 align="center">🔥 GitHub Streak</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=shegab754-pixel&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
