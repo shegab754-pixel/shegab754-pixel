@@ -219,7 +219,22 @@ Technologies: HTML | CSS | JavaScript
 - Training Completion Certificate
 - June 2025
 
+<h2 align="center">📜 Courses & Certifications</h2>
 
+<p align="center">
+  <img src="./images/photo_2026-12-07_12-57-08 (2).jpg" width="250" alt="NTI UI UX Certificate"/>
+  <img src="./images/photo_2026-12-07_12-57-08 (3).jpg" width="250" alt="Elements of AI Certificate"/>
+  <img src="./images/photo_2026-12-07_12-57-08 (4).jpg" width="250" alt="Google AI Certificate"/>
+</p>
+
+---
+<h3>👗 Lila's Closet – Clothing App UI/UX Design</h3>
+
+A clothing app design focused on creating an attractive and user-friendly shopping experience.
+
+<p align="center">
+  <img src="./images/photo_2026-12-07_12-57-08.jpg" width="400" alt="Lila's Closet Design"/>
+</p>
 
 
 ⭐ Thanks for visiting my profile!
