@@ -1,5 +1,10 @@
 Hi there, I'm Shahd Hegab 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Information+Technology+Student;Software+Development+Enthusiast;UI%2FUX+Design+Lover;Exploring+Artificial+Intelligence" alt="Typing SVG" />
+</p>
+
+
 💻 IT Student | Front-End Developer | Software Development Enthusiast
 
 Welcome to my GitHub profile!
@@ -117,5 +122,104 @@ A UI/UX design project focused on creating a user-friendly experience for pet ca
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shegab754-pixel&label=PROFILE+VIEWS&color=6366f1&style=flat-square" alt="Profile Views"/>
 </p>
+
+<h2 align="center">🔥 GitHub Streak</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=shegab754-pixel&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
+</p>
+
+<h2 align="center">🏆 GitHub Trophies</h2>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shegab754-pixel&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shegab754-pixel&label=PROFILE+VIEWS&color=6366f1&style=flat-square" alt="Profile Views"/>
+</p>
+
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://github.com/shegab754-pixel">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/shahd-hegab-1ab158357/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<h3>🏥 PulseNet – Smart Hospital Management System</h3>
+
+A smart hospital management system designed to organize hospital operations and improve patient management.
+
+Technologies: C# | ASP.NET Core MVC | Entity Framework Core | SQL Server
+
+---
+
+<h3>🐾 Pet Care App – UI/UX Design</h3>
+
+A user-friendly UI/UX design project for pet care services, created using Figma.
+
+Tools: Figma | UI/UX Design
+
+---
+
+<h3>🌸 Flower Store – E-commerce Website</h3>
+
+An online flower store designed to showcase flower collections and provide a smooth shopping experience.
+
+Technologies: HTML | CSS | JavaScript
+
+---
+
+<h3>🍔 Burger Restaurant Website</h3>
+
+A modern burger restaurant website with an attractive design and interactive user experience.
+
+Technologies: HTML | CSS | JavaScript
+
+<h2 align="center">🌟 Soft Skills</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Teamwork-4CAF50?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Communication-2196F3?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-9C27B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Time_Management-FF9800?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Critical_Thinking-009688?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Adaptability-E91E63?style=for-the-badge"/>
+</p>
+
+<h2 align="center">📜 Courses & Certifications</h2>
+
+<h3>🎨 UI/UX Design – NTI & ITIDA</h3>
+
+- Summer Training Program
+- Duration: 120 Hours
+- Technical Training: 90 Hours
+- Freelancing Training: 30 Hours
+- August 2025
+
+---
+
+<h3>🤖 Elements of AI for Business</h3>
+
+- MinnaLearn & University of Helsinki
+- Certificate of Completion
+- December 2025
+
+---
+
+<h3>💡 Boost Your Productivity with AI</h3>
+
+- Google Maharat
+- Training Completion Certificate
+- June 2025
+
+
+
 
 ⭐ Thanks for visiting my profile!
